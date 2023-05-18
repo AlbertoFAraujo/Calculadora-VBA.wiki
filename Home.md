@@ -1,33 +1,25 @@
-Bem-vindo à seção de Tutoriais de Projetos! 
-
-Aqui você encontrará uma coleção de tutoriais de projetos desenvolvidos com foco na análise de dados. Como uma das áreas mais dinâmicas e em crescimento no mundo da tecnologia, a Data Science tem o poder de transformar dados brutos em informações valiosas que impulsionam a tomada de decisão e a inovação. 
-
-Compartilhar os projetos com vocês é uma maneira de mostrar a relevância e o impacto que a Data Science pode ter em qualquer setor. Explore os projetos e veja como podemos ajudar a transformar dados em conhecimento acionável.
-
-A seção será subdivida em três categorias para gerar alcance a todos os níveis de aprendizado, sendo elas:
-
-🟢 Básica;
-🟡 Intermediária;
-🔴 Avançada.
-🟢1. Calculadora VBA 🟢
+# 🟢1. Calculadora VBA 🟢
 Este projeto tem por objetivo criar uma calculadora utilizando somente os métodos e propriedades do VBA(Visual Basic for Applications), tornando-o como uma aplicação e descaracterizando o visual tradicional de Excel. Abaixo as fases que compõem o desenvolvimento da Calculadora.
 
-Fase 1: Definição de Layout e funcionalidades;
-Fase 2: Desenvolvimento do front-end da aplicação;
-Fase 3: Desenvolvimento do back-end da aplicação;
-Fase 4: Testes e tratamento de erros.
+* Fase 1: Definição de Layout e funcionalidades;
+* Fase 2: Desenvolvimento do front-end da aplicação;
+* Fase 3: Desenvolvimento do back-end da aplicação;
+* Fase 4: Testes e tratamento de erros.
+
 O prazo estipulado para o desenvolvimento é de 1 dia e utilizaremos os seguintes conceitos no desenvolvimento da aplicação:
 
-UserForms VBA(Formulários) - TextBox e Label;
-Módulo de Classe - POO(Programa Orientado à Objetos);
-Eventos internos - Initialize, Click, MouseDown, MouseMove e MouseUp;
-Loopings e lógica de Programação - For each, Select Case, If Else;
-    [Baixar planilha completa (Calculadora)](https://www.blogger.com/blog/page/edit/779566992907611616/820508495647318286#)
+* UserForms VBA(Formulários) - TextBox e Label;
+* Módulo de Classe - POO(Programa Orientado à Objetos);
+* Eventos internos - Initialize, Click, MouseDown, MouseMove e MouseUp;
+* Loopings e lógica de Programação - For each, Select Case, If Else;
 
-1.2 Roteiro
-Passo 01: Acessar a guia de Desenvolvedor do Excel (atalho: alt + f11);
+[Baixar planilha completa (Calculadora)](https://www.blogger.com/blog/page/edit/779566992907611616/820508495647318286#)
 
+## 1.2 Roteiro
 
+**Passo 01:** Acessar a guia de Desenvolvedor do Excel (atalho: alt + f11);
+
+![image](https://github.com/AlbertoFAraujo/Calculadora-VBA/assets/105552990/9381d3a3-634c-47a6-8716-c12684c15380)
 Figura 01 - Guia desenvolvedor
 
 Passo 02: Criar um novo Userform e renomeá-lo para "Calculadora"; 
