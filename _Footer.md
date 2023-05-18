@@ -1,1 +1,1 @@
-Desenvolvido por Alberto Araujo │ 2023
+Desenvolvido por Alberto Araujo │  Copyright © 2023
